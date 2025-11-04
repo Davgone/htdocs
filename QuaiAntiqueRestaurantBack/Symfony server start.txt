@@ -1,0 +1,12 @@
+[OK] Web server listening
+      The Web server is using PHP CGI 8.2.12
+      https://127.0.0.1:8000
+
+
+[Web Server ] Oct 16 10:02:58 |DEBUG  | PHP    Reloading PHP versions
+[Web Server ] Oct 16 10:02:58 |DEBUG  | PHP    Using PHP version 8.2.12 (from Platform.sh: C:\xampp\htdocs\QuaiAntiqueRestaurantBack\studi-restaurant-symfony-lts-api\.platform.app.yaml)
+[Web Server ] Oct 16 10:02:58 |INFO   | PHP    listening path="C:\\xampp\\php\\php-cgi.exe" php="8.2.12" port=52902
+[Web Server ] Oct 16 10:02:58 |DEBUG  | PHP    Using PHP version 8.2.12 (from Platform.sh: C:\xampp\htdocs\QuaiAntiqueRestaurantBack\studi-restaurant-symfony-lts-api\.platform.app.yaml)
+[PHP-CGI    ] Oct 16 10:02:58 |INFO   | RUNNER Watching file C:\xampp\htdocs\QuaiAntiqueRestaurantBack\studi-restaurant-symfony-lts-api\php.ini cmd="PHP-CGI"   
+[PHP-CGI    ] Oct 16 10:02:58 |DEBUG  | RUNNER Waiting for channels (first boot)
+[PHP-CGI    ] Oct 16 10:03:00 |DEBUG  | RUNNER Received timer message (first boot) 

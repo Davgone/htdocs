@@ -1,0 +1,110 @@
+@import url("/node_modules/bootstrap-icons/font/bootstrap-icons.css");
+@import 'custom';
+
+html{
+    position: relative;
+    min-height: 100%;
+}
+
+main{
+    margin-bottom: 270px; /* Hauteur du footer */
+}
+
+
+
+footer.footer {
+    padding: 15px 0;
+    position: absolute;
+    bottom : 0;
+    width: 100%;
+}
+
+p{
+    font-family:font-family-serif;
+    font-size: 18px;
+}
+
+.hero-scene {
+    position : relative;
+    margin-bottom: 15px;
+    &::before{
+        content:"";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+    background-image: url("../images/FondHeroScene.jpg");
+    background-size: cover;
+    filter: brightness(0.3);
+    }
+
+    *{
+       //positionner les éléments devant le ::before //
+        position: relative;
+        z-index: 1;
+    }
+.hero-scene-content{
+    height: 300px;
+    display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 0px;
+}
+}
+
+.text-justify{
+    text-align: justify;
+}
+
+.image-card{
+   position: relative;
+    &:hover{
+        .titre-image, .action-image-buttons{
+            opacity: 1;
+            transition: opacity 0.5s ease-in-out;
+        }
+        img{
+            filter: brightness(0.3);
+        }
+    }
+        
+   
+    img{
+        transition: all 0.5s ease-in-out;
+    }
+    .titre-image{
+         position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            opacity: 0;
+    }
+    }
+
+    .action-image-buttons{
+        position: absolute;
+        top: 0%;
+        left: 0%;
+        transform: translate(0%, 0%);
+        width: 100%;
+        padding: 5px;
+        display: flex;
+        justify-content: space-between;
+        opacity: 0;
+        transition: opacity 0.5s ease-in-out;
+    }
+
+    .form-label{
+        color: $primary;
+
+    }
+
+    .allReservations{
+        a{
+            display: block;
+            color: black;
+            padding: 10px;
+        }
+    }
